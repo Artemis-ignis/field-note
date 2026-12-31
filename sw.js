@@ -1,4 +1,4 @@
-const VERSION = '202612291919-7071ad0c';
+const VERSION = '202612311801-38be4388';
 const FILES = ["./","./chart-4.4.1.js","./manifest.json","./licenses.txt","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./apple-touch-icon.png"];
 const PREFIX = 'field-note-';
 const CACHE = PREFIX + VERSION;
